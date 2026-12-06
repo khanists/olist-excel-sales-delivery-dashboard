@@ -92,4 +92,4 @@ To refresh the workbook, download the Olist CSV files from Kaggle, keep them in 
 
 ---
 
-[Khaerun Nisa'Tri Safaati] | [www.linkedin.com/in/khaerun-nisa-ts] | [https://github.com/khanists]
+[Khaerun Nisa'Tri Safaati] | [www.linkedin.com/...] | [https://github.com/khanists]
